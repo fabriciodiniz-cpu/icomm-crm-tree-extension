@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arvore Hierarquica CRM - Icomm</title>
+
+  <script src="tableau.extensions.1.latest.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="state-empty" class="state-panel">
+    <div class="state-icon">&#9634;</div>
+    <p>Arraste <strong>Regiao</strong>, <strong>Estado</strong> e <strong>Clientes Ativos</strong><br>
+       para os encodings na Marks Card.</p>
+  </div>
+
+  <div id="state-loading" class="state-panel" style="display:none">
+    <div class="spinner"></div>
+    <p>Carregando dados...</p>
+  </div>
+
+  <div id="state-error" class="state-panel" style="display:none">
+    <div class="state-icon error-icon">&#9888;</div>
+    <p id="error-message">Erro desconhecido.</p>
+  </div>
+
+  <div id="chart-container" style="display:none">
+    <div id="toolbar">
+      <button id="btn-expand-all" title="Expandir todos os nos">Expandir tudo</button>
+      <button id="btn-collapse-all" title="Recolher para raiz">Recolher</button>
+      <span id="chart-title"></span>
+    </div>
+    <svg id="tree-svg">
+      <g id="tree-root"></g>
+    </svg>
+  </div>
+
+  <div id="tooltip" class="tooltip" style="display:none"></div>
+
+  <button id="debug-toggle" type="button">debug</button>
+  <textarea id="debug" class="hidden" readonly spellcheck="false"></textarea>
+
+  <script src="main.js"></script>
+</body>
+</html>

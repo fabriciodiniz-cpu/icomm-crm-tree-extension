@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest manifest-version="0.1" xmlns="http://www.tableau.com/xml/extension_manifest">
+  <worksheet-extension id="com.icomm.crm-tree.local" extension-version="1.0.0">
+    <default-locale>en_US</default-locale>
+    <name resource-id="name" />
+    <description>Diagrama de arvore hierarquica CRM (Regiao - Estado - Cidade) - LOCAL DEV</description>
+    <author name="Icomm BI" email="ia@icommgroup.com.br" organization="Icomm" website="https://icommgroup.com.br" />
+    <min-api-version>1.11</min-api-version>
+    <source-location>
+      <url>http://localhost:8765/index.html</url>
+    </source-location>
+    <icon/>
+    <encoding id="crm-tree+regiao">
+      <display-name>Regiao</display-name>
+      <data-spec>
+        <data-type>string</data-type>
+      </data-spec>
+    </encoding>
+    <encoding id="crm-tree+estado">
+      <display-name>Estado</display-name>
+      <data-spec>
+        <data-type>string</data-type>
+      </data-spec>
+    </encoding>
+    <encoding id="crm-tree+cidade">
+      <display-name>Cidade</display-name>
+      <data-spec>
+        <data-type>string</data-type>
+      </data-spec>
+    </encoding>
+    <encoding id="crm-tree+contagem">
+      <display-name>Clientes Ativos</display-name>
+    </encoding>
+  </worksheet-extension>
+  <resources>
+    <resource id="name">
+      <text locale="en_US">Arvore CRM (Icomm) - LOCAL</text>
+    </resource>
+  </resources>
+</manifest>
